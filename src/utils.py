@@ -13,6 +13,7 @@ def add(*args):
     Returns:
         float: Sum of all arguments
     """
+    print(f"[ADD] Adding {len(args)} numbers")  # Partner A improvement
     if not args:
         return 0
     return sum(args)
@@ -28,6 +29,7 @@ def subtract(*args):
     Returns:
         float: Result of subtraction
     """
+    print(f"[SUBTRACT] Subtracting {len(args)-1} numbers from {args[0] if args else 0}")  # Partner B improvement
     if not args:
         return 0
     if len(args) == 1:
