@@ -13,6 +13,7 @@ def add(*args):
     Returns:
         float: Sum of all arguments
     """
+    print(f"[ADD] Adding {len(args)} numbers")  # Partner A improvement
     if not args:
         return 0
     return sum(args)
