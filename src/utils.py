@@ -37,3 +37,47 @@ def subtract(*args):
     for num in args[1:]:
         result -= num
     return result
+
+
+def multiply(*args):
+    """
+    Multiply an unlimited number of parameters.
+    
+    Args:
+        *args: Numbers to multiply together
+        
+    Returns:
+        float: Product of all arguments
+    """
+    if not args:
+        return 0
+    
+    result = 1
+    for num in args:
+        result *= num
+    return result
+
+
+def divide(*args):
+    """
+    Divide the first parameter by all subsequent parameters.
+    
+    Args:
+        *args: Numbers where first is dividend, rest are divisors
+        
+    Returns:
+        float: Result of division
+        
+    Raises:
+        ZeroDivisionError: If any divisor is zero
+        ValueError: If less than 2 arguments provided
+    """
+    if len(args) < 2:
+        raise ValueError("Division requires at least 2 arguments")
+    
+    result = args[0]
+    for num in args[1:]:
+        if num == 0:
+            raise ZeroDivisionError("Cannot divide by zero")
+        result /= num
+    return result
