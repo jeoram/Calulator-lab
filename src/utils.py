@@ -29,6 +29,7 @@ def subtract(*args):
     Returns:
         float: Result of subtraction
     """
+    print(f"[SUBTRACT] Subtracting {len(args)-1} numbers from {args[0] if args else 0}")  # Partner B improvement
     if not args:
         return 0
     if len(args) == 1:
