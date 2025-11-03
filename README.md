@@ -92,7 +92,3 @@ This part intentionally simulates a conflict to practice resolution.
     * Partner B: `feature/improve-subtract`
 2.  **Intentional Conflict**: Each partner edits the **same line** in `utils.py` (e.g., adds print statements).
 3.  **Merge & Resolve**: Merge both branches sequentially into `main` to **intentionally trigger a conflict**. Work together to resolve the conflict correctly.
-4.  **Final QA**: Re-run all tests (`pytest` and `flake8`) to confirm that the conflict resolution did not break any functionality.
-
-
-Le fichier `README.md` est maintenant entièrement en anglais, conforme à la structure et aux exigences du laboratoire.
